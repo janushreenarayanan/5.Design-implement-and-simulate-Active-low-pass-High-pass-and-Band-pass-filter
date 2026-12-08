@@ -95,6 +95,7 @@ Let Ri = Rf = 10 KΩ
 
   **BPF:**
   **CIRCUIT DIAGRAM**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fc523820-b543-47b4-81ce-fb95cde41b9a" />
 
 
   **MODEL GRAPH:**
